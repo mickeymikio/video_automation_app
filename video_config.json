@@ -1,0 +1,25 @@
+{
+    "clips": [
+        {
+            "type": "video",
+            "path": "input/clip1.mp4",
+            "duration": 5.0,
+            "transition": "fade"
+        },
+        {
+            "type": "text_overlay",
+            "text": "Hello World",
+            "duration": 3.0,
+            "transition": null
+        },
+        {
+            "type": "video",
+            "path": "input/clip2.mp4",
+            "duration": 8.0,
+            "transition": "crossFade"
+        }
+    ],
+    "transitions": ["fade", "crossFade", "slideLeftRight"],
+    "output_format": "mp4",
+    "codec": "libx264"
+}

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "video-automation-app"
+version = "0.1.0"
+description = "動画自動編集アプリ — テキスト指示でトランジション・字幕・音声合成を自動化するPython CLIツール"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "mickey", email = "mickey@example.com"},
+]
+keywords = ["video", "automation", "editing", "subtitle", "tts", "moviepy"]
+
+[project.scripts]
+video = "video_automation_app.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["video_automation_app*"]
