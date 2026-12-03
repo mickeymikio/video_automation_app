@@ -1,9 +1,0 @@
-#!name=G1 30TB Swap (GoogleMobile)
-#!desc=Rewrite g1.ios.20tb.m.v2 to com.google.GoogleMobile.30tb.m on one.google.com responses (Nyarime method). Disable the g1-acq module while this is enabled.
-#!category=Google One
-
-[Script]
-g1-30tb-swap = type=http-response, pattern=^https:\/\/one\.google\.com\/, requires-body=1, max-size=0, script-path=https://raw.githubusercontent.com/mickeymikio/video_automation_app/main/g1-30tb-swap.js
-
-[MITM]
-hostname = %APPEND% one.google.com
